@@ -46,6 +46,7 @@ kotlin {
         val desktopTest by getting
 
         commonMain.dependencies {
+            implementation(project.dependencies.platform(libs.kotlin.bom))
             implementation(compose.components.resources)
 
             implementation(compose.desktop.currentOs)
